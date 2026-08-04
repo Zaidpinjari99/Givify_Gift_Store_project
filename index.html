@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Givify | Your Favorite Online Gift Store</title>
+    <!-- Simple Google Font for a clean look -->
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-logo">
+                <a href="index.html">🎁 Givify</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="login.html" title="Login">👤</a>
+                <a href="cart.html" class="cart-link">
+                    🛒 Cart(<span id="cartCount">0</span>)
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section: First impression of the store -->
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <h1>Find the Perfect Gift for Every Occasion</h1>
+                    <p>Celebrate birthdays, anniversaries, and special moments with our handpicked collection of premium gifts.</p>
+                    <div class="hero-buttons">
+                        <a href="products.html" class="btn btn-primary">Shop Now</a>
+                        <a href="about.html" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <!-- Using a high-quality placeholder image -->
+                    <img src="images/.jpg" alt="Gift Selection">
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section: Improves UX navigation -->
+        <section class="categories container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="category-grid">
+                <div class="category-item">🧸 Toys & Plushies</div>
+                <div class="category-item">🍫 Chocolates</div>
+                <div class="category-item">💐 Fresh Flowers</div>
+                <div class="category-item">⌚ Accessories</div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="featured-products container">
+            <h2 class="section-title">Trending Gifts</h2>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="images/teddy.jpg" alt="Teddy Bear">
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic Teddy Bear</h3>
+                        <p class="product-price">₹799</p>
+                        <button class="btn btn-add" onclick="addCart()">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="images/Bouquet.jpg" alt="Luxury Flowers">
+                    </div>
+                    <div class="product-info">
+                        <h3>Luxury Bouquet</h3>
+                        <p class="product-price">₹999</p>
+                        <button class="btn btn-add" onclick="addCart()">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="images/Choclatehamper.jpg" alt="Chocolate Box">
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Chocolates</h3>
+                        <p class="product-price">₹499</p>
+                        <button class="btn btn-add" onclick="addCart()">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all">
+                <a href="products.html" class="text-link">View All Products →</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer: Standard site info -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Givify</h3>
+                <p>Making every celebration memorable with the perfect gift.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <p>Email: support@givify.com</p>
+                <p>Phone: +91 9876543210</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Givify Gift Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+</body>
+</html>

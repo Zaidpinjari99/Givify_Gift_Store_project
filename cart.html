@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | Givify</title>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Specific styles for the cart layout */
+        .cart-container {
+            display: flex;
+            gap: 30px;
+            margin-top: 30px;
+            align-items: flex-start;
+        }
+
+        .cart-items-list {
+            flex: 2;
+            background: var(--white);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .cart-item {
+            display: flex;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid var(--border-color);
+            gap: 20px;
+        }
+
+        .cart-item:last-child {
+            border-bottom: none;
+        }
+
+        .cart-item img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .item-details {
+            flex: 1;
+        }
+
+        .item-details h3 {
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        .item-price {
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .cart-summary {
+            flex: 1;
+            background: var(--white);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 100px;
+        }
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+
+        .summary-total {
+            border-top: 2px solid var(--border-color);
+            padding-top: 15px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+        }
+
+        @media (max-width: 768px) {
+            .cart-container {
+                flex-direction: column;
+            }
+            .cart-summary {
+                position: static;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-logo">
+                <a href="index.html">🎁 Givify</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="login.html">👤</a>
+                <a href="cart.html" class="cart-link active">
+                    🛒 Cart(<span id="cartCount">0</span>)
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section style="padding: 40px 0;">
+            <h1 class="section-title" style="text-align: left;">Shopping Cart</h1>
+            
+            <div class="cart-container">
+                <!-- Left: Items List -->
+                <div class="cart-items-list">
+                    <!-- Mock Item 1 -->
+                    <div class="cart-item">
+                        <img src="images/teddy.jpg" alt="Gift">
+                        <div class="item-details">
+                            <h3>Classic Teddy Bear</h3>
+                            <p style="color: var(--text-light); font-size: 0.9rem;">Qty: 1</p>
+                        </div>
+                        <p class="item-price">₹799</p>
+                    </div>
+
+                    <!-- Mock Item 2 -->
+                    <div class="cart-item">
+                        <img src="images/Bouquet.jpg" alt="Gift">
+                        <div class="item-details">
+                            <h3>Premium Chocolates</h3>
+                            <p style="color: var(--text-light); font-size: 0.9rem;">Qty: 1</p>
+                        </div>
+                        <p class="item-price">₹499</p>
+                    </div>
+
+                    <div style="margin-top: 20px;">
+                        <a href="products.html" class="text-link">← Continue Shopping</a>
+                    </div>
+                </div>
+
+                <!-- Right: Summary Card -->
+                <aside class="cart-summary">
+                    <h2 style="margin-bottom: 20px; font-size: 1.3rem;">Order Summary</h2>
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span>₹1298</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span style="color: green;">FREE</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax (GST)</span>
+                        <span>₹0</span>
+                    </div>
+                    <div class="summary-row summary-total">
+                        <span>Total</span>
+                        <span>₹1298</span>
+                    </div>
+                    
+                    <a href="checkout.html" class="btn btn-primary" style="width: 100%; text-align: center; margin-top: 20px;">
+                        Proceed to Checkout
+                    </a>
+                    
+                    <p style="font-size: 0.8rem; color: var(--text-light); text-align: center; margin-top: 15px;">
+                        Secure Payment Guaranteed 🔒
+                    </p>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Givify</h3>
+                <p>Making every celebration memorable with the perfect gift.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <p>Email: support@givify.com</p>
+                <p>Phone: +91 9876543210</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Givify Gift Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

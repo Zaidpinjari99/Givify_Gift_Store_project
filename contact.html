@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Givify Gift Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Specific layout for Contact Page */
+        .contact-grid {
+            display: flex;
+            gap: 40px;
+            margin: 40px 0;
+            align-items: flex-start;
+        }
+
+        .contact-info {
+            flex: 1;
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            border-left: 5px solid var(--primary-color);
+        }
+
+        .contact-form-wrapper {
+            flex: 2;
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+        }
+
+        .info-group {
+            margin-bottom: 25px;
+        }
+
+        .info-group h3 {
+            color: var(--secondary-color);
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+        }
+
+        .info-group p {
+            color: var(--text-light);
+        }
+
+        /* Mock Map Placeholder */
+        .map-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #e5e5e5;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+            margin-top: 20px;
+            border: 1px solid #ddd;
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-logo">
+                <a href="index.html">🎁 Givify</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="login.html">👤</a>
+                <a href="cart.html" class="cart-link">
+                    🛒 Cart(<span id="cartCount">0</span>)
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Page Header -->
+        <section style="padding: 40px 0; text-align: center;">
+            <h1 class="section-title">Get In Touch</h1>
+            <p style="color: var(--text-light);">Have a question or need help with an order? We're here for you.</p>
+        </section>
+
+        <div class="contact-grid">
+            <!-- Left: Contact Details -->
+            <aside class="contact-info">
+                <div class="info-group">
+                    <h3>📍 Our Location</h3>
+                    <p>123 Gift Street, Celebration Mall,<br>Mumbai, Maharashtra 400001</p>
+                </div>
+
+                <div class="info-group">
+                    <h3>📧 Email Us</h3>
+                    <p>hello@givify.com<br>support@givify.com</p>
+                </div>
+
+                <div class="info-group">
+                    <h3>📞 Call Us</h3>
+                    <p>+91 98765 43210<br>022-1234567</p>
+                </div>
+
+                <div class="info-group">
+                    <h3>⏰ Business Hours</h3>
+                    <p>Mon - Sat: 10:00 AM - 8:00 PM<br>Sunday: Closed</p>
+                </div>
+
+                <div class="map-placeholder">
+                    <p>Map View (Google Maps API)</p>
+                </div>
+            </aside>
+
+            <!-- Right: Contact Form -->
+            <section class="contact-form-wrapper">
+                <form id="contactForm" onsubmit="event.preventDefault(); sendMessage();">
+                    <div class="form-group">
+                        <label style="display: block; font-weight: 600; margin-bottom: 8px;">Your Name</label>
+                        <input type="text" id="contactName" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label style="display: block; font-weight: 600; margin-bottom: 8px;">Email Address</label>
+                        <input type="email" id="contactEmail" placeholder="name@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label style="display: block; font-weight: 600; margin-bottom: 8px;">Subject</label>
+                        <select style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit; margin-bottom: 20px;">
+                            <option>General Inquiry</option>
+                            <option>Order Status</option>
+                            <option>Bulk Gifting</option>
+                            <option>Return/Refund</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label style="display: block; font-weight: 600; margin-bottom: 8px;">Message</label>
+                        <textarea id="contactMessage" rows="5" placeholder="How can we help you today?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 1rem;">
+                        Send Message
+                    </button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Givify</h3>
+                <p>Making every celebration memorable with the perfect gift.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="products.html">Browse Gifts</a></li>
+                    <li><a href="about.html">Our Vision</a></li>
+                    <li><a href="contact.html">Help Center</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Givify Gift Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function sendMessage() {
+            const name = document.getElementById('contactName').value;
+            if(name) {
+                alert("Hi " + name + ", your message has been sent successfully! Our team will contact you soon. 😊");
+                document.getElementById('contactForm').reset();
+            }
+        }
+    </script>
+    <script src="js/app.js"></script>
+</body>
+</html>

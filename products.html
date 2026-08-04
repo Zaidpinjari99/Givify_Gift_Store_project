@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products | Givify Gift Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar (Consistent with Index) -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-logo">
+                <a href="index.html">🎁 Givify</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="login.html" title="Login">👤</a>
+                <a href="cart.html" class="cart-link">
+                    🛒 Cart(<span id="cartCount">0</span>)
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Page Header -->
+        <section class="page-title-section" style="padding: 40px 0; text-align: center;">
+            <h1 class="section-title">Our Gift Collection</h1>
+            <p style="color: var(--text-light);">Browse through our handpicked treasures for your loved ones.</p>
+        </section>
+
+        <!-- Simple Filter Bar (UI Improvement) -->
+        <div class="filter-bar" style="display: flex; justify-content: center; gap: 10px; margin-bottom: 40px; flex-wrap: wrap;">
+            <button class="btn btn-secondary" style="padding: 8px 20px; font-size: 0.9rem;">All</button>
+            <button class="btn btn-secondary" style="padding: 8px 20px; font-size: 0.9rem; background: white; border: 1px solid #ddd;">Personalized</button>
+            <button class="btn btn-secondary" style="padding: 8px 20px; font-size: 0.9rem; background: white; border: 1px solid #ddd;">Combos</button>
+            <button class="btn btn-secondary" style="padding: 8px 20px; font-size: 0.9rem; background: white; border: 1px solid #ddd;">Occasions</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid">
+            <!-- Product 0 -->
+            <div class="product-card">
+                <div class="product-img"><img src="images/birthdaybox.jpg" alt="Gift"></div>
+                <div class="product-info">
+                    <h3>Birthday Surprise Box</h3>
+                    <p class="product-price">₹499</p>
+                    <button class="btn btn-add" onclick="addCart()">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-img"><img src="images/aniverseryframe.jpg" alt="Gift"></div>
+                <div class="product-info">
+                    <h3>Anniversary Frame</h3>
+                    <p class="product-price">₹649</p>
+                    <button class="btn btn-add" onclick="addCart()">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-img"><img src="images/mug.jpg" alt="Gift"></div>
+                <div class="product-info">
+                    <h3>Customized Coffee Mug</h3>
+                    <p class="product-price">₹799</p>
+                    <button class="btn btn-add" onclick="addCart()">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-img"><img src="images/handmadegreetingcard.jpg" alt="Gift"></div>
+                <div class="product-info">
+                    <h3>Handmade Greeting Card</h3>
+                    <p class="product-price">₹949</p>
+                    <button class="btn btn-add" onclick="addCart()">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-img"><img src="images/watch.jpg" alt="Gift"></div>
+                <div class="product-info">
+                    <h3>Premium Watch Set</h3>
+                    <p class="product-price">₹1099</p>
+                    <button class="btn btn-add" onclick="addCart()">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="product-img"><img src="images/Choclatehamper.jpg" alt="Gift"></div>
+                <div class="product-info">
+                    <h3>Chocolate Hamper</h3>
+                    <p class="product-price">₹1249</p>
+                    <button class="btn btn-add" onclick="addCart()">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="product-img"><img src="images/goldenrose.jpg" alt="Gift"></div>
+                <div class="product-info">
+                    <h3>Golden Rose Gift</h3>
+                    <p class="product-price">₹1399</p>
+                    <button class="btn btn-add" onclick="addCart()">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card">
+                <div class="product-img"><img src="images/perfume.jpg" alt="Gift"></div>
+                <div class="product-info">
+                    <h3>Luxury Perfume Duo</h3>
+                    <p class="product-price">₹1549</p>
+                    <button class="btn btn-add" onclick="addCart()">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Givify</h3>
+                <p>Making every celebration memorable with the perfect gift.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <p>Email: support@givify.com</p>
+                <p>Phone: +91 9876543210</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Givify Gift Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

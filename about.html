@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Givify Gift Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Specific styles for the About page layout */
+        .about-story {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            padding: 60px 0;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-image {
+            flex: 1;
+        }
+
+        .about-image img {
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+
+        .mission-box {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        @media (max-width: 768px) {
+            .about-story {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-logo">
+                <a href="index.html">🎁 Givify</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="login.html">👤</a>
+                <a href="cart.html" class="cart-link">
+                    🛒 Cart(<span id="cartCount">0</span>)
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- About Hero -->
+        <section style="padding: 40px 0; text-align: center;">
+            <h1 class="section-title">The Givify Story</h1>
+            <p style="color: var(--text-light); max-width: 700px; margin: 0 auto;">
+                We believe that gifting is an art—a way to express love, gratitude, and joy to the people who matter most.
+            </p>
+        </section>
+
+        <!-- Story Section -->
+        <section class="about-story">
+            <div class="about-text">
+                <h2 style="margin-bottom: 20px; color: var(--secondary-color);">How We Started</h2>
+                <p style="margin-bottom: 15px;">
+                    Founded in 2026, Givify began as a small college project with a simple mission: to make finding the perfect gift easy and stress-free. We realized that while there are many stores, finding something truly "thoughtful" was still a challenge.
+                </p>
+                <p>
+                    Today, we curate a wide range of premium products—from plush toys to luxury hampers—ensuring that every gift sent through us carries a special message of care and quality.
+                </p>
+            </div>
+            <div class="about-image">
+                <img src="images/team.jpg" alt="Our Team at Work">
+            </div>
+        </section>
+
+        <!-- Mission Statement -->
+        <section class="mission-box">
+            <h2 style="margin-bottom: 10px;">Our Mission</h2>
+            <p style="font-size: 1.2rem; font-style: italic;">
+                "To deliver happiness through curated gifts that create lasting memories."
+            </p>
+        </section>
+
+        <!-- Why Choose Us Grid -->
+        <section style="padding: 60px 0;">
+            <h2 class="section-title">Why Choose Us?</h2>
+            <div class="category-grid">
+                <div class="category-item">
+                    <div style="font-size: 2rem; margin-bottom: 10px;">🌟</div>
+                    <h3>Quality First</h3>
+                    <p style="font-size: 0.9rem; font-weight: normal; margin-top: 10px; color: var(--text-light);">
+                        We hand-inspect every item to ensure it meets our premium standards.
+                    </p>
+                </div>
+                <div class="category-item">
+                    <div style="font-size: 2rem; margin-bottom: 10px;">🚀</div>
+                    <h3>Fast Delivery</h3>
+                    <p style="font-size: 0.9rem; font-weight: normal; margin-top: 10px; color: var(--text-light);">
+                        Your surprises are delivered on time, every time, with care.
+                    </p>
+                </div>
+                <div class="category-item">
+                    <div style="font-size: 2rem; margin-bottom: 10px;">💬</div>
+                    <h3>24/7 Support</h3>
+                    <p style="font-size: 0.9rem; font-weight: normal; margin-top: 10px; color: var(--text-light);">
+                        Our friendly team is always here to help you with your order.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Givify</h3>
+                <p>Making every celebration memorable with the perfect gift.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="products.html">All Products</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Givify Gift Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
